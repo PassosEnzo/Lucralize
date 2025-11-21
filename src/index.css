@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Lucralize - Sistema Financeiro Premium */
+    /* Background: Grafite escuro elegante */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    /* Cards com leve elevação */
+    --card: 217 33% 17%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 217 33% 17%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary: Verde esmeralda - Prosperidade */
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Grafite médio */
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted: Tons sutis */
+    --muted: 215 28% 17%;
+    --muted-foreground: 217 10% 65%;
+
+    /* Accent: Verde vibrante para highlights */
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive: Vermelho suave para despesas */
+    --destructive: 0 77% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success: Verde brilhante para lucros */
+    --success: 160 84% 39%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: Âmbar para atenção */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders e inputs escuros */
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 160 84% 39%;
+
+    --radius: 0.75rem;
+
+    /* Gradientes premium */
+    --gradient-primary: linear-gradient(135deg, hsl(160 84% 39%) 0%, hsl(160 84% 49%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(217 33% 17%) 0%, hsl(222 47% 11%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(217 33% 17%) 50%, hsl(160 84% 39% / 0.1) 100%);
+    
+    /* Shadows elegantes */
+    --shadow-sm: 0 2px 4px hsl(222 47% 11% / 0.1);
+    --shadow-md: 0 4px 6px hsl(222 47% 11% / 0.2);
+    --shadow-lg: 0 10px 20px hsl(222 47% 11% / 0.3);
+    --shadow-glow: 0 0 30px hsl(160 84% 39% / 0.3);
+
+    /* Transitions suaves */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar */
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 28% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 215 25% 27%;
+    --sidebar-ring: 160 84% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
